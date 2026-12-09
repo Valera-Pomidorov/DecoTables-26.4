@@ -1,122 +1,106 @@
-# DecoTables 26.4 — Modular 3D Wooden Tables
+# DecoTables 26.4 — 3D Tables & Gamer Desk Setup
 
-**DecoTables 26.4** is a lightweight, vanilla-friendly Minecraft resource pack that transforms **top wooden slabs** into modular **3D Wooden Tables** inspired by classic furniture mods *(created with AI assistance)*.
+**DecoTables 26.4** is a lightweight, vanilla-style resource pack for **Minecraft 26.4** that adds modular **3D Wooden Tables** (inspired by classic furniture mods) along with a **Gaming Mousepad + Mouse** and a **Gamer Coffee Mug** *(created with AI assistance)*.
 
-No mods, plugins, or data packs are required — everything works purely through vanilla block models!
+No mods, no OptiFine, no extra setup — just drop it into `resourcepacks` and build!
 
 ---
 
-## 🪵 How It Works & Replaced Blocks
+## 🪵 What Gets Replaced (4 Items Total)
 
-This resource pack renames and modifies **top-placed** wooden slabs (`type=top`) so you can build tables of **any shape, length, or width** while keeping regular bottom slabs available for building!
+All 4 items are **automatically renamed in both English and Russian** inside your inventory so you can easily find them:
 
-| Vanilla Block | Renamed In-Game Item | Placement Type | Visual Appearance |
+| Vanilla Block | New In-Game Name (EN / RU) | How to Place | What You Get |
 | :--- | :--- | :--- | :--- |
-| **Oak Slab** (`oak_slab`) | **Table Center (Tabletop)** *(Центр стола)* | **Top Slab (`type=top`)** | A flat wooden tabletop panel **without legs** for the middle section of your table. |
-| **Spruce Slab** (`spruce_slab`) | **Table Edge (With Legs)** *(Край стола)* | **Top Slab (`type=top`)** | A wooden tabletop panel supported by **sturdy wooden log legs** for outer edges and corners. |
+| **Oak Slab** (`oak_slab`) | **Table Center (Tabletop)** / *Центр стола (столешница)* | **Top Slab** *(upper half)* | Smooth wooden tabletop **without legs** for the middle of your table. |
+| **Spruce Slab** (`spruce_slab`) | **Table Edge (With Legs)** / *Край стола (с ножками)* | **Top Slab** *(upper half)* | Tabletop section **with wooden legs** reaching the floor for edges and corners. |
+| **Black Carpet** (`black_carpet`) | **RGB Mousepad with Gaming Mouse** / *RGB Коврик с игровой мышью* | **On any table or floor** | Sleek gaming desk mat with glowing RGB border and a 3D mouse. |
+| **Flower Pot** (`flower_pot`) | **Gamer RGB Coffee Mug** / *Геймерская RGB-кружка с кофе* | **On any table or floor** | Cozy 3D coffee mug with glowing RGB rim for your desk. |
 
-> **Important Feature:** **Bottom slabs (`type=bottom`)** and **double slabs (`type=double`)** remain completely vanilla! You only get 3D table parts when placing slabs in the **upper half** of a block space.
-
----
-
-## 🛠️ How to Build Tables in Your World (Important!)
-
-1. **Place in the Upper Half (`Top`):** Aim at the **upper half** of an adjacent block (or build off a temporary block and break it) so the slab snaps to the **top** position — placing it on the ground as a bottom slab will place a regular vanilla slab.
-2. **Build the Center First (or Edges):** Place **Oak Slabs** (*Table Center*) in the top position to form the floating tabletop surface of any length or width.
-3. **Add the Legs on the Edges:** Place **Spruce Slabs** (*Table Edge*) in the top position along the outer edges or corners to attach the wooden legs reaching down to the floor.
-4. **Decorate Freely:** Since top slabs sit flush with the top of a full block, you can place flower pots, lanterns, cakes, signs, or other decorations right on top of the table without floating gaps!
+> **Good to know:** Normal **bottom slabs** and **double slabs** stay 100% vanilla, so your roofs, stairs, and floors won't break!
 
 ---
 
-## ⚙️ Compatibility & Requirements
+## 🛠️ How to Build a Table in 10 Seconds
 
-* **Minecraft Version:** Built and tested for **Minecraft Java Edition 26.4** (also compatible with 26.4 Release Candidates).
-* **No OptiFine Required:** Uses 100% vanilla JSON block models, meaning it works out of the box in Vanilla, Fabric, Forge, NeoForge, and Quilt.
-* **Shader & Texture Pack Friendly:** Uses your active pack's wood textures, so if you use a custom texture pack or shaders, the tables will automatically match your style!
-
----
-
-## 📥 Step-by-Step Installation
-
-1. Download the **`DecoTables`** `.zip` archive from this repository (or from CurseForge).
-2. Launch Minecraft **26.4** and go to **Options → Resource Packs**.
-3. Click **Open Pack Folder** at the bottom of the screen.
-4. Move or copy the downloaded `.zip` file directly into the `resourcepacks` folder (**do not unzip it**).
-5. Return to the game, find **DecoTables** in the *Available* list on the left, and click the arrow to move it to the *Selected* list on the right.
-6. Click **Done** and enjoy decorating!
+1. **Place slabs in the TOP half of a block:** Aim at the **upper half** of a side block (or use a temporary block and break it). If you place a slab on the floor, it stays a regular half-block.
+2. **Make the tabletop:** Place **Oak Slabs** (*Table Center*) in the top position to make a table of any size (1×2, 2×4, huge dining table — anything).
+3. **Add the legs:** Place **Spruce Slabs** (*Table Edge*) in the top position on the corners or sides — the legs automatically reach the floor.
+4. **Drop your gamer gear on top:** Place the **Black Carpet** (*RGB Mousepad with Gaming Mouse*) and **Flower Pot** (*Gamer RGB Coffee Mug*) right on the tabletop — zero floating gaps!
 
 ---
 
-## ❓ Frequently Asked Questions (FAQ)
+## 📥 Quick Installation (30 Seconds)
 
-* **Why did my slab place as a normal wooden slab instead of a table?**  
-  You placed it as a **bottom slab** on the floor. Aim at the **top half** of a block next to it so it places as a **top slab** — it will immediately turn into a 3D table piece!
-* **Why does this work so well with decorations?**  
-  Because **top slabs** are aligned with the top surface of a full block (`Y = 1.0`), anything you place on top of the table (lanterns, signs, cakes, pots) sits directly on the tabletop with zero floating!
-* **Does this affect crafting recipes?**  
-  No. Crafting recipes (3 planks → 6 slabs) remain standard Minecraft recipes.
+1. Download **`DecoTables_26.4.zip`**.
+2. Open Minecraft **26.4** → **Options → Resource Packs → Open Pack Folder**.
+3. Drag **`DecoTables_26.4.zip`** into the `resourcepacks` folder (**do not unzip it**).
+4. Enable it in the game menu and click **Done**!
+
+---
+
+## ❓ Quick Answers
+
+* **Why did my slab look normal?** You placed it on the ground (bottom half). Aim at the **top half** of a block next to it so it snaps upward!
+* **Does it work on servers and in Survival?** Yes, 100%! Crafting recipes (3 planks → 6 slabs, 2 black wool → 3 carpets, 3 bricks → 1 flower pot) are completely unchanged.
+* **Does it work with shaders and other packs?** Yes, tables automatically use the wood textures from whatever texture pack or shaders you have enabled.
 
 ---
 ---
 
-# DecoTables 26.4 — Модульные 3D-столы (Русский)
+# DecoTables 26.4 — 3D-столы и геймерский сетап (Русский)
 
-**DecoTables 26.4** — это лёгкий ресурспак в ванильном стиле для Minecraft, который превращает **верхние деревянные плиты** в модульные **3D-столы**, вдохновлённые классическими модами на мебель *(создано с помощью ИИ)*.
+**DecoTables 26.4** — лёгкий ресурспак в ванильном стиле для **Minecraft 26.4**, который добавляет модульные **3D-столы** (в духе старых модов на мебель), а также **геймерский коврик с мышкой** и **кружку кофе** *(создано с помощью ИИ)*.
 
-Для работы не нужны моды, плагины или дата-паки — всё работает исключительно на стандартных моделях блоков игры!
+Никаких модов и OptiFine не нужно — просто закинь архив в папку `resourcepacks` и строй!
 
 ---
 
-## 🪵 Как это работает и какие блоки заменены
+## 🪵 Что заменено (всего 4 предмета)
 
-Ресурспак переименовывает в инвентаре и изменяет модели дубовой и еловой плит **только в верхнем положении (`type=top`)**, чтобы вы могли собирать столы **любой формы и размера**, сохраняя при этом обычные нижние полублоки для строительства!
+Все 4 предмета **переименованы в инвентаре (и на русском, и на английском)**, чтобы их было легко найти:
 
-| Ванильный блок | Новое название в игре | Положение при установке | Внешний вид |
+| Ванильный блок | Новое название в игре | Как ставить | Что получится |
 | :--- | :--- | :--- | :--- |
-| **Дубовая плита** (`oak_slab`) | **Центр стола (столешница)** | **Верхняя плита (`top`)** | Ровная деревянная столешница **без ножек** для центральной части стола. |
-| **Еловая плита** (`spruce_slab`) | **Край стола (с ножками)** | **Верхняя плита (`top`)** | Секция столешницы с **деревянными ножками** до пола для краёв и углов. |
+| **Дубовая плита** (`oak_slab`) | **Центр стола (столешница)** | **Верхней плитой** | Ровная столешница **без ножек** для середины стола. |
+| **Еловая плита** (`spruce_slab`) | **Край стола (с ножками)** | **Верхней плитой** | Секция столешницы **с ножками** до пола для краёв и углов. |
+| **Чёрный ковёр** (`black_carpet`) | **RGB Коврик с игровой мышью** | **На стол или пол** | Игровой коврик с подсветкой по краям и 3D-мышкой. |
+| **Цветочный горшок** (`flower_pot`) | **Геймерская RGB-кружка с кофе** | **На стол или пол** | Уютная 3D-кружка кофе с подсветкой для рабочего стола. |
 
-> **Важная особенность:** **Нижние полублоки (`type=bottom`)** и **двойные плиты (`type=double`)** остаются полностью стандартными! Части стола появляются только тогда, когда вы ставите плиту в **верхнюю половину блока**.
-
----
-
-## 🛠️ Как правильно строить столы (Важно!)
-
-1. **Ставьте плиты только ВЕРХНИМИ:** наводите прицел на **верхнюю половину** соседнего блока (или поставьте временный блок, прикрепите к нему плиту сверху и сломайте временный блок). Если поставить плиту просто на пол, она останется обычным нижним полублоком.
-2. **Соберите столешницу:** разместите **Дубовые плиты** (*«Центр стола (столешница)»*) в верхнем положении, задав нужную длину и ширину стола.
-3. **Добавьте ножки по краям:** прикрепите **Еловые плиты** (*«Край стола (с ножками)»*) по краям или углам столешницы — ножки аккуратно опустятся прямо до пола.
-4. **Ставьте декор без зазоров:** так как верхняя плита находится на уровне целого блока, любые предметы сверху (таблички, фонари, горшки, торты) ставятся прямо на столешницу без висения в воздухе!
+> **Важно:** Обычные **нижние полублоки** и **двойные плиты** остаются ванильными — ваши крыши, полы и лестницы в мире не сломаются!
 
 ---
 
-## ⚙️ Совместимость и требования
+## 🛠️ Как собрать стол за 10 секунд
 
-* **Версия Minecraft:** создано и протестировано для **Minecraft Java Edition 26.4** (также подходит для предрелизов 26.4 RC).
-* **OptiFine не требуется:** используются только стандартные JSON-модели Minecraft, поэтому пак работает на чистой Vanilla, а также на Fabric, Forge, NeoForge и Quilt.
-* **Совместимость с шейдерами и другими текстурпаками:** модели берут текстуры дерева из вашего активного набора ресурсов и автоматически подстраиваются под ваш стиль!
-
----
-
-## 📥 Пошаговая установка
-
-1. Скачайте `.zip`-архив **`DecoTables`** из этого репозитория (или со страницы CurseForge).
-2. Запустите Minecraft **26.4** и перейдите в **Настройки → Пакеты ресурсов**.
-3. Нажмите кнопку **Открыть папку с пакетами** в нижней части экрана.
-4. Переместите или скопируйте скачанный `.zip`-файл прямо в папку `resourcepacks` (**распаковывать архив не нужно**).
-5. Вернитесь в игру, найдите **DecoTables** в левой колонке (*Доступные*) и нажмите на стрелку, чтобы перенести его в правую колонку (*Выбранные*).
-6. Нажмите **Готово** и наслаждайтесь строительством!
+1. **Ставьте плиты только ВЕРХНИМИ:** цельтесь в **верхнюю половину** соседнего блока (или поставьте вспомогательный блок и сломайте его). Если поставить плиту просто на землю, она останется обычным полублоком.
+2. **Сделайте столешницу:** расставьте **Дубовые плиты** (*«Центр стола (столешница)»*) в верхнем положении — размер стола может быть любым (хоть 1×2, хоть огромный банкетный стол).
+3. **Добавьте ножки:** прикрепите **Еловые плиты** (*«Край стола (с ножками)»*) по углам или краям — ножки сами упрутся в пол.
+4. **Поставьте декор:** положите сверху **Чёрный ковёр** (*«RGB Коврик с игровой мышью»*) и **Цветочный горшок** (*«Геймерская RGB-кружка с кофе»*) — всё встаёт ровно на стол без висения в воздухе!
 
 ---
 
-## ❓ Частые вопросы (FAQ)
+## 📥 Быстрая установка (30 секунд)
 
-* **Почему плита поставилась как обычный деревянный полублок, а не как стол?**  
-  Вы поставили её на пол как **нижнюю плиту**. Поставьте её в **верхнюю половину** блока (прицелившись в верхнюю часть соседнего блока) — и она сразу превратится в часть 3D-стола!
-* **Почему декор на столе стоит так ровно?**  
-  Потому что верхняя плита совпадает по высоте с верхней гранью обычного блока — таблички, фонари и цветочные горшки встают прямо на поверхность стола без зазора.
-* **Меняются ли крафты в выживании?**  
-  Нет. Крафт остаётся стандартным (3 доски → 6 плит).
+1. Скачайте **`DecoTables_26.4.zip`**.
+2. Откройте Minecraft **26.4** → **Настройки → Пакеты ресурсов → Открыть папку с пакетами**.
+3. Перетащите **`DecoTables_26.4.zip`** в папку `resourcepacks` (**распаковывать архив не нужно**).
+4. Включите пак в меню игры и нажмите **Готово**!
+
+---
+
+## ❓ Частые вопросы
+
+* **Почему плита поставилась как обычный полублок?** Вы поставили её на пол (в нижнюю половину блока). Прицельтесь в **верхнюю половину** соседнего блока, чтобы плита встала сверху!
+* **Работает ли в выживании и на серверах?** Да, на 100%! Все крафты стандартные (3 доски → 6 плит, 2 чёрной шерсти → 3 ковра, 3 кирпича → 1 горшок).
+* **Совместимо ли с шейдерами и другими текстурпаками?** Да, столы берут текстуры дерева из вашего текущего пака и отлично смотрятся с любыми шейдерами.
+
+
 
 
   
 <img width="3839" height="2154" alt="image" src="https://github.com/user-attachments/assets/03e979bc-0718-4d16-92d5-5bcc86e569aa" />
+
+
+
+<img width="3839" height="2159" alt="image" src="https://github.com/user-attachments/assets/bfadd533-cb6d-4cd4-b361-0408fb45003c" />
